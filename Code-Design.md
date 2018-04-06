@@ -11,7 +11,3 @@ Since this app attempts to demonstrate a couple of ways Android applications can
 The google play-services authentication package offers support for Android applications needing a Google+ account to authenticate.  When the Google icon is tapped, a signInIntent is fired to allow the user to enter their Google credentials.  The googleSignInOptions builder allows requests to get user's ID, email, or profile picture for use throughout the entire app while the user is authenticated under their Google+ account.
 
 The firebase authentication package offers out of the box classes for users who have signed up for a firebase account, accomplished by registering while running this app.  In addition to registration, the firebase authentication package includes methods for password reset, in which an email is sent to the address that the user registered under.  Signing in with a firebase account is event driven in which if the task is succesful, the firebase instance allows access to the user's display name and display email for use throughout the app. 
-
-## Pages
-
-![](C:\Users\James\Desktop\Screenshot_20180406-173150.png)
